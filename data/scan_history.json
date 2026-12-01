@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-01",
+      "file": "signals_2026-12-01.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 241,
+      "top_conviction": {
+        "ticker": "ROS.V",
+        "score": 85,
+        "grade": "A"
+      },
+      "runtime_seconds": 483
+    },
+    {
       "date": "2026-11-28",
       "file": "signals_2026-11-28.json",
       "total_movers": 250,
