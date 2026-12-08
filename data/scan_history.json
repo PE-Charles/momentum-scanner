@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-08",
+      "file": "signals_2026-12-08.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 240,
+      "top_conviction": {
+        "ticker": "NTLX.V",
+        "score": 85,
+        "grade": "A"
+      },
+      "runtime_seconds": 471
+    },
+    {
       "date": "2026-12-05",
       "file": "signals_2026-12-05.json",
       "total_movers": 250,
