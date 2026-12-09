@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-09",
+      "file": "signals_2026-12-09.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 243,
+      "top_conviction": {
+        "ticker": "CHS.V",
+        "score": 79,
+        "grade": "A"
+      },
+      "runtime_seconds": 489
+    },
+    {
       "date": "2026-12-08",
       "file": "signals_2026-12-08.json",
       "total_movers": 250,

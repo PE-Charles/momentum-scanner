@@ -23702,7 +23702,9 @@
     "yf_ticker": "XTC.TO",
     "name": "Exco Technologies Limited",
     "exchange": "TSX",
-    "sector": "Other"
+    "sector": "Consumer Cyclical",
+    "industry": "Auto Parts",
+    "market_cap_cad": 339006432
   },
   {
     "ticker": "XTD.TO",
