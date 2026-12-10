@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-10",
+      "file": "signals_2026-12-10.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 240,
+      "top_conviction": {
+        "ticker": "CEXY.CN",
+        "score": 71,
+        "grade": "B"
+      },
+      "runtime_seconds": 478
+    },
+    {
       "date": "2026-12-09",
       "file": "signals_2026-12-09.json",
       "total_movers": 250,
