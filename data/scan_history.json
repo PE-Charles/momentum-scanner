@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-11",
+      "file": "signals_2026-12-11.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 235,
+      "top_conviction": {
+        "ticker": "GZD.V",
+        "score": 86,
+        "grade": "A"
+      },
+      "runtime_seconds": 482
+    },
+    {
       "date": "2026-12-10",
       "file": "signals_2026-12-10.json",
       "total_movers": 250,
