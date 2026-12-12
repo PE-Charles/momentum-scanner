@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-12",
+      "file": "signals_2026-12-12.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 232,
+      "top_conviction": {
+        "ticker": "AFI.CN",
+        "score": 78,
+        "grade": "A"
+      },
+      "runtime_seconds": 440
+    },
+    {
       "date": "2026-12-11",
       "file": "signals_2026-12-11.json",
       "total_movers": 250,

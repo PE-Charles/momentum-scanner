@@ -2557,7 +2557,9 @@
     "yf_ticker": "BEAU.CN",
     "name": "Beaumont Exploration Corp.",
     "exchange": "CSE",
-    "sector": "Other"
+    "sector": "Basic Materials",
+    "industry": "Other Industrial Metals & Mining",
+    "market_cap_cad": 1388000
   },
   {
     "ticker": "BECN.V",
