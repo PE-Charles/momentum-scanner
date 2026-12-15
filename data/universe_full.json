@@ -23051,7 +23051,9 @@
     "yf_ticker": "WATR.V",
     "name": "Current Water Technologies Inc.",
     "exchange": "TSXV",
-    "sector": "Other"
+    "sector": "Industrials",
+    "industry": "Pollution & Treatment Controls",
+    "market_cap_cad": 3698850
   },
   {
     "ticker": "WAVE.V",
