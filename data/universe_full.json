@@ -19795,7 +19795,9 @@
     "yf_ticker": "SEGN.V",
     "name": "Seegnal Inc.",
     "exchange": "TSXV",
-    "sector": "Other"
+    "sector": "Healthcare",
+    "industry": "Health Information Services",
+    "market_cap_cad": 936110
   },
   {
     "ticker": "SEI.V",
