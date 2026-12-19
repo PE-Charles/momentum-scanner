@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-19",
+      "file": "signals_2026-12-19.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 244,
+      "top_conviction": {
+        "ticker": "CPI.V",
+        "score": 79,
+        "grade": "A"
+      },
+      "runtime_seconds": 455
+    },
+    {
       "date": "2026-12-18",
       "file": "signals_2026-12-18.json",
       "total_movers": 250,
