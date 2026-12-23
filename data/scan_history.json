@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-23",
+      "file": "signals_2026-12-23.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 244,
+      "top_conviction": {
+        "ticker": "NMI.V",
+        "score": 84,
+        "grade": "A"
+      },
+      "runtime_seconds": 501
+    },
+    {
       "date": "2026-12-22",
       "file": "signals_2026-12-22.json",
       "total_movers": 250,
