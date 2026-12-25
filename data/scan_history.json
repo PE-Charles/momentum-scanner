@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-25",
+      "file": "signals_2026-12-25.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 243,
+      "top_conviction": {
+        "ticker": "RSMX.V",
+        "score": 76,
+        "grade": "A"
+      },
+      "runtime_seconds": 470
+    },
+    {
       "date": "2026-12-24",
       "file": "signals_2026-12-24.json",
       "total_movers": 250,
