@@ -1,6 +1,19 @@
 {
   "scans": [
     {
+      "date": "2026-12-26",
+      "file": "signals_2026-12-26.json",
+      "total_movers": 250,
+      "signals": 250,
+      "confirmed": 245,
+      "top_conviction": {
+        "ticker": "EDM.V",
+        "score": 82,
+        "grade": "A"
+      },
+      "runtime_seconds": 499
+    },
+    {
       "date": "2026-12-25",
       "file": "signals_2026-12-25.json",
       "total_movers": 250,
